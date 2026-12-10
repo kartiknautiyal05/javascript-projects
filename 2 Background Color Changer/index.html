@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BackGround Color Changer</title>
+</head>
+
+<style>
+    button{
+        margin: 5px;
+        padding: 10px;
+        font-size: large;
+    }
+
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: rgb(40, 40, 40);
+    }
+
+    .parent {
+        box-shadow: 0px 0px 20px -5px rgb(24, 143, 229);
+        padding: 100px;
+    }
+    
+</style>
+
+
+<body>
+
+    <div class="parent" style="border: 2px solid black; border-radius: 10px;">
+        <button id="red" style="background-color: red; color: black; border: 1px solid black; border-radius: 4px; padding: 20px 40px 20px 40px">Red</button>
+        <button id="blue" style="background-color: blue; color: black; border: 1px solid black; border-radius: 4px; padding: 20px 40px 20px 40px">Blue</button>
+        <button id="pink" style="background-color: pink; color: black; border: 1px solid black; border-radius: 4px; padding: 20px 40px 20px 40px">Pink</button>
+        <button id="green" style="background-color: green; color: black; border: 1px solid black; border-radius: 4px; padding: 20px 40px 20px 40px;">Green</button>
+        <button id="yellow" style="background-color: yellow; color: black; border: 1px solid black; border-radius: 4px; padding: 20px 40px 20px 40px">Yellow</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
